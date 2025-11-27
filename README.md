@@ -23,7 +23,7 @@ A production-ready sentiment analysis system powered by DistilBERT transformer m
 ### 1. Installation
 ```
 Clone repository
-git clone <your-repo-url>
+git clone https://github.com/chinmaydhamgunde/sentiment-analysis-chatbot
 cd sentiment-analysis-chatbot
 ```
 ```
